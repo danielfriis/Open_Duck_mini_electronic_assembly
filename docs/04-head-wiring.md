@@ -68,7 +68,7 @@ TNKR's step 51 drawing labels them 1 W flashlight LEDs. A white LED needs about 
 
 Join the two cathodes at the LEDs and run one wire to stripboard column 4 (GND). TNKR runs the cathode to Pi pin 14; the stripboard keeps the header pin free. If an eye lights on the wrong side, swap the wires on pins 16 and 18.
 
-The runtime also supports a projector LED on GPIO 25 (pin 22). It is not in the kit.
+The runtime also supports a projector LED on GPIO 25 (pin 22). TNKR's step 51 now includes it, with its own 100 Ω resistor and the cathode joined to the eyes. **Unverified** whether the kit includes a third LED; the BOM lists eye LEDs and a reflector.
 
 ## Amplifier and microphone (I2S)
 

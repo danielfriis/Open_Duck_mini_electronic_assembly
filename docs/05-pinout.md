@@ -49,6 +49,8 @@ IMU on I2C (pins 3, 5) and I2S audio (pins 12, 35, 38, 40) use the Pi's fixed ha
 
 ## Foot switches
 
+TNKR's current step 53 shows two switches per foot, wired in parallel: C to C, NO to NO. Then one wire pair runs from each foot, as below. One switch per foot works the same way.
+
 The switch closes when the foot touches the ground. NO goes to the GPIO, COM (marked C) goes to GND, as in TNKR step 53. The two are interchangeable: the switch only joins them. Never use NC; it inverts the reading. The runtime enables a pull-up and reads a low pin as contact.
 
-TNKR connects both feet's C terminals to pin 9 together with the IMU ground: three wires on one pin. This build uses pins 14 and 20.
+TNKR runs both feet's grounds to pin 9, and since December 2026 moves the IMU ground to pin 30 (step 32). This build uses pins 14 and 20 for the feet and keeps the IMU on pin 9.

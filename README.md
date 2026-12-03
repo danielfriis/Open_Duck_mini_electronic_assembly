@@ -16,6 +16,7 @@ The official sources disagree with each other in places: the GitHub assembly gui
 
 | File | Contents |
 |---|---|
+| [docs/00-assembly-guide.md](docs/00-assembly-guide.md) | **Start here.** Step-by-step assembly in build order, with a check after each step |
 | [docs/01-overview.md](docs/01-overview.md) | System overview and power architecture |
 | [docs/02-battery-pack.md](docs/02-battery-pack.md) | BMS pads, solder order, charger, switch, measurements |
 | [docs/03-power-distribution.md](docs/03-power-distribution.md) | WAGO split, servo board, UBEC, head disconnect |
