@@ -90,7 +90,18 @@ In this order:
 
 1. Cut a red and a black 18 AWG lead, about 20 cm each. They get trimmed in step C3, before the cells go in. Tin the ends.
 2. Black 18 AWG to **⊖** (W08 start). Red 18 AWG to **⊕** (W06 start).
-3. Charger **BAT−** to **⊖** first (W04), on top of the black lead. Then **BAT+** to **⊕** (W05). Some chargers print BAT as OUT. 20 AWG.
+3. The kit's charger has four labelled pads. Use only the two on the battery side, at the end away from the USB-C socket:
+
+   ![Kit charger](../diagrams/photos/charger-kit.jpg)
+
+   | Charger pad | Goes to | Wire |
+   |---|---|---|
+   | **GND** (battery side) | BMS **⊖** | Black 20 AWG (W04) |
+   | **BAT** | BMS **⊕** | Red 20 AWG (W05) |
+   | VIN, GND (USB side) | Nothing | — |
+
+   The two large slotted pads between GND and BAT are probably the same connections, made for thicker wire. On 200 Ω: the upper large pad to the GND hole and the lower large pad to the BAT hole should each read near 0 Ω. Use the holes or the large pads, whichever is easier.
+4. Solder the charger **GND** wire to **⊖** first, on top of the black lead. Then the charger **BAT** wire to **⊕**.
 
 **Check:** 0V to ⊖ still reads open. ⊕ to ⊖ does not read near 0 Ω. Put tape over the two free lead ends so they cannot touch each other.
 
