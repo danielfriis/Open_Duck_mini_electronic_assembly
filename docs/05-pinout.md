@@ -49,7 +49,7 @@ IMU on I2C (pins 3, 5) and I2S audio (pins 12, 35, 38, 40) use the Pi's fixed ha
 
 ## Foot switches
 
-TNKR's current step 53 shows two switches per foot, wired in parallel: C to C, NO to NO. Then one wire pair runs from each foot, as below. One switch per foot works the same way.
+The kit has two switches per foot (confirmed on the kit, and in TNKR step 53). Wire the two in each foot in parallel inside the foot: C to C, NO to NO (W56–W59). Either switch closing registers contact. Then one wire pair runs from each foot, as below.
 
 The switch closes when the foot touches the ground. NO goes to the GPIO, COM (marked C) goes to GND, as in TNKR step 53. The two are interchangeable: the switch only joins them. Never use NC; it inverts the reading. The runtime enables a pull-up and reads a low pin as contact.
 

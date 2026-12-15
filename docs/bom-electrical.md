@@ -23,7 +23,7 @@ From the TNKR kit BOM, electrical items only.
 | 2.1 mm barrel jack | 1 | TNKR's wording. No step uses it, and TNKR does not say whether it is a plug or a socket. Use it for the head disconnect if you can make a matching pair |
 | BNO055 IMU | 1 | |
 | SPH0645 I2S microphone | 1 | |
-| Foot contact switches | 2 | |
+| Foot contact switches | 4 | Two per foot, wired in parallel |
 | Dupont wire | 1 | |
 | Electric wire | 1 | |
 | 50 cm micro-USB to USB-C cable | 2 | Pi ↔ servo board |

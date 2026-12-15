@@ -113,12 +113,13 @@ Follow TNKR 8–32. Stop at these two steps:
 
 Before you press the switches into the feet:
 
-1. Count the switches per foot. TNKR's current drawing for step 53 shows **two per foot**, wired in parallel. One per foot also works.
-2. Use the **C** (COM) and **NO** lugs. Never NC.
-3. Two switches in one foot: join C to C and NO to NO with short wires. Then one wire pair leaves the foot.
-4. Solder a wire to C and a wire to NO, long enough to run up through the neck to the Pi in the head, with slack for the legs to move. Use two colours, and mark left and right.
+Each foot has **two** switches. They work in parallel: either one closing registers contact.
 
-**Check:** on 200 Ω between the two wires of a foot: open when no switch is pressed, near 0 Ω when you press any switch.
+1. Use the **C** (COM) and **NO** lugs. Never NC.
+2. Join the two switches of one foot with short wires: C to C, NO to NO (W56–W59).
+3. Solder a wire to C and a wire to NO of one switch, long enough to run up through the neck to the Pi in the head, with slack for the legs to move. Use two colours, and mark left and right.
+
+**Check:** on 200 Ω between the two long wires of a foot: open when no switch is pressed, near 0 Ω when you press either switch.
 
 ### B2. IMU (TNKR 31–32)
 

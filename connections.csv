@@ -52,3 +52,7 @@ W52,sb,bus1,legl,in,BUS,servo cable,
 W53,sb,bus2,legr,in,BUS,servo cable,
 W54,legl,in,neck,in,BUS,servo cable,Unverified which bus chain the neck and head servos continue from
 W55,pi,csi,cam,csi,CSI,ribbon,
+W56,footl,no,footl2,no,FOOT,signal,Short link inside the left foot: the two switches in parallel
+W57,footl,com,footl2,com,GND,signal,Short link inside the left foot
+W58,footr,no,footr2,no,FOOT,signal,Short link inside the right foot: the two switches in parallel
+W59,footr,com,footr2,com,GND,signal,Short link inside the right foot

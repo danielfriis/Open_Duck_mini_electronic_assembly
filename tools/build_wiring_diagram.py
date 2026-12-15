@@ -50,7 +50,7 @@ DIAGRAMS = {
               "sb": 4, "ubec": 4, "legl": 5, "legr": 5, "strip": 5, "neck": 6},
     "head": {"ubec": 0, "strip": 1, "earr": 2, "earl": 2, "amp": 2, "pi": 3,
              "r1": 4, "r2": 4, "ledr": 5, "ledl": 5},
-    "signals": {"sb": 0, "imu": 0, "footl": 0, "footr": 0, "cam": 0, "pi": 1,
+    "signals": {"sb": 0, "imu": 0, "footl": 0, "footl2": -1, "footr": 0, "footr2": -1, "cam": 0, "pi": 1,
                 "mic": 2, "amp": 3, "spk": 4},
 }
 
