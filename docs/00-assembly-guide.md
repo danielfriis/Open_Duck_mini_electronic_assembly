@@ -22,6 +22,8 @@ Test the meter first: touch the probes together. On 200 Ω it must show about 0.
 
 **Wire colours:** red is always plus, black is always minus. The BMS midpoint wire (BM) gets any other colour: yellow, orange, white or green. A jumper wire with the Dupont plug cut off is fine for BM.
 
+**The kit's wire:** the kit has one thick wire ("electric wire"), and it is red. Use it for every power lead, plus and minus. Mark each minus lead with black tape or black heat-shrink at both ends. Jumper wires (26–28 AWG) are for signals only: they cannot carry the servo current and do not clamp in a WAGO 221-613.
+
 **Soldering two wires on one pad:** tin both wire ends. If the pad has a hole, the thick wire goes through the hole, and the thin wire goes on top. If not, twist the two tinned ends together, tin the twist and solder it on as one.
 
 **Never:** solder onto a cell. Insert cells before the BMS wiring is finished. Connect anything with the switch on.

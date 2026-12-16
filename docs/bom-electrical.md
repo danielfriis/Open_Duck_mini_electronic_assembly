@@ -25,7 +25,7 @@ From the TNKR kit BOM, electrical items only.
 | SPH0645 I2S microphone | 1 | |
 | Foot contact switches | 4 | Two per foot, wired in parallel |
 | Dupont wire | 1 | |
-| Electric wire | 1 | |
+| Electric wire | 1 | Red only (confirmed on the kit). Used for all power leads; mark minus leads black. Gauge unverified |
 | 50 cm micro-USB to USB-C cable | 2 | Pi ↔ servo board |
 | Raspberry Pi camera | 1 | |
 
