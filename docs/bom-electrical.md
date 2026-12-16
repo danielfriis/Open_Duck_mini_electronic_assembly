@@ -37,7 +37,7 @@ From the TNKR kit BOM, electrical items only.
 | Male pin header, 1×40, 2.54 mm | 1 | Stripboard: two 2-pin pieces for the ear servos |
 | Male pin header, 2×20, 2.54 mm | 1 | Only if your Pi has no header |
 | WAGO 221-613 or 221-413 (3-way) | 2 (+1 spare) | Plus and minus split |
-| 100 Ω resistor | 2 | Eye LEDs. Check whether your kit includes them |
+| 100 Ω resistor, 1/4 W | 2 | Eye LEDs. Not in the kit (confirmed). 3 if you wire a projector LED |
 | Dupont housings and crimp pins | Assortment | Or cut female–female jumper wires in half |
 | Heat-shrink tube | Assortment | |
 
